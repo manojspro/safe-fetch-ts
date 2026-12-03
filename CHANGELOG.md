@@ -1,5 +1,11 @@
 # safe-fetch-ts
 
+## 1.0.1
+
+### Patch Changes
+
+- d4682c9: Add standard SPDX MIT license field to package.json
+
 ## 1.0.0
 
 ### Major Changes

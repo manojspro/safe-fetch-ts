@@ -1,6 +1,6 @@
 # safe-fetch-ts
 
-Zero-dependency, tiny TypeScript `fetch` wrapper with typed discriminated-union results, automatic `response.ok` handling, timeouts, smart retries, and Standard Schema (Zod / Valibot / ArkType) validation.
+Zero-dependency, tiny(<200kb) yet powerful TypeScript `fetch` wrapper with typed discriminated-union results, automatic `response.ok` handling, timeouts, smart retries, and Standard Schema (Zod / Valibot / ArkType) validation.
 
 [![npm version](https://img.shields.io/npm/v/safe-fetch-ts.svg)](https://www.npmjs.com/package/safe-fetch-ts)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/safe-fetch-ts)](https://bundlephobia.com/package/safe-fetch-ts)

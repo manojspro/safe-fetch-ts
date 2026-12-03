@@ -32,7 +32,7 @@
 		"retries",
 		"validation"
 	],
-	"licenses": "MIT",
+	"license": "MIT",
 	"packageManager": "pnpm@12.23.0",
 	"type": "module",
 	"sideEffects": false,

@@ -1,0 +1,94 @@
+{
+	"name": "safe-fetch-ts",
+	"version": "1.0.0",
+	"description": "Zero-dependency, tiny <2KB, TypeScript-first fetch wrapper with typed results, timeouts, smart retries, and Standard Schema validation.",
+	"author": "Manoj <https://github.com/manojspro>",
+	"homepage": "https://github.com/manojspro/safe-fetch-ts#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/manojspro/safe-fetch-ts.git"
+	},
+	"bugs": {
+		"url": "https://github.com/manojspro/safe-fetch-ts/issues"
+	},
+	"keywords": [
+		"fetch",
+		"typescript",
+		"safe-fetch",
+		"http",
+		"client",
+		"retry",
+		"timeout",
+		"standard-schema",
+		"zod",
+		"valibot",
+		"arktype",
+		"result",
+		"zero-dependency",
+		"wrapper",
+		"typed",
+		"results",
+		"timeouts",
+		"retries",
+		"validation"
+	],
+	"licenses": "MIT",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.23.0",
+			"onFail": "download"
+		}
+	},
+	"packageManager": "pnpm@12.23.0",
+	"type": "module",
+	"sideEffects": false,
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		}
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"test:coverage": "vitest run --coverage",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check",
+		"lint:fix": "biome check --write .",
+		"check:pkg": "publint && pnpm pack && attw safe-fetch-ts-*.tgz && rm -f safe-fetch-ts-*.tgz",
+		"check:all": "pnpm typecheck && pnpm lint && pnpm test:coverage && pnpm build && pnpm check:pkg",
+		"release": "pnpm build && changeset publish"
+	},
+	"devDependencies": {
+		"@arethetypeswrong/cli": "^0.18.5",
+		"@biomejs/biome": "^2.6.9",
+		"@changesets/cli": "^3.1.0",
+		"@types/node": "^26.6.11",
+		"@typescript/typescript6": "^6.0.2",
+		"@vitest/coverage-v8": "^5.1.2",
+		"publint": "^0.3.25",
+		"tsup": "^9.0.0",
+		"typescript": "^6.0.3",
+		"vitest": "^5.1.2"
+	}
+}

@@ -1,11 +1,15 @@
 # safe-fetch-ts
 
-Zero-dependency, tiny(<200kb) yet powerful TypeScript `fetch` wrapper with typed discriminated-union results, automatic `response.ok` handling, timeouts, smart retries, and Standard Schema (Zod / Valibot / ArkType) validation.
+Fetch Helper - Zero-dependency, tiny(<3kb) yet Powerful TypeScript `fetch` wrapper with typed discriminated-union results, automatic `response.ok` handling, timeouts, smart retries, and Standard Schema (Zod / Valibot / ArkType) validation.
 
 [![npm version](https://img.shields.io/npm/v/safe-fetch-ts.svg)](https://www.npmjs.com/package/safe-fetch-ts)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/safe-fetch-ts)](https://bundlephobia.com/package/safe-fetch-ts)
 [![CI](https://github.com/manojspro/safe-fetch-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/manojspro/safe-fetch-ts/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/safe-fetch-ts.svg)](./LICENSE)
+[![MPrifact Hub](https://img.shields.io/badge/Docs%20%26%20Hub-MPrifact-blue)](https://mprifact-hub.pages.dev/npm/safe-fetch-ts/)
+
+- **Package Page & Docs:** [https://mprifact-hub.pages.dev/npm/safe-fetch-ts/](https://mprifact-hub.pages.dev/npm/safe-fetch-ts/)
+- **All MPrifact Packages:** [https://mprifact-hub.pages.dev/](https://mprifact-hub.pages.dev/)
 
 Works everywhere `fetch` exists: **Node.js 20+, Bun, Deno, Cloudflare Workers, Vercel Edge, React, Next.js, Vue, Angular, and browsers.**
 
@@ -229,6 +233,10 @@ Override per request with `parseAs: "json" | "text" | "blob" | "arrayBuffer" | "
 | `isSafeFetchError(err)`                                                                    | Runtime type guard for narrowing `unknown` caught errors. |
 
 ---
+
+## More Packages by MPrifact
+
+Explore all our open-source developer tools and packages at **[MPrifact Hub](https://mprifact-hub.pages.dev/)**, or view the dedicated docs for this package at **[mprifact-hub.pages.dev/npm/safe-fetch-ts](https://mprifact-hub.pages.dev/npm/safe-fetch-ts/)**.
 
 ## License
 

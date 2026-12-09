@@ -1,5 +1,11 @@
 # safe-fetch-ts
 
+## 1.0.2
+
+### Patch Changes
+
+- 6b3e6a5: Add MPrifact Hub documentation and homepage links
+
 ## 1.0.1
 
 ### Patch Changes

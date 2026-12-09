@@ -1,6 +1,6 @@
 {
 	"name": "safe-fetch-ts",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"description": "Zero-dependency, tiny <3KB, TypeScript-first fetch wrapper with typed results, timeouts, smart retries, and Standard Schema validation.",
 	"author": "Manoj <https://github.com/manojspro>",
 	"homepage": "https://mprifact-hub.pages.dev/npm/safe-fetch-ts/",
